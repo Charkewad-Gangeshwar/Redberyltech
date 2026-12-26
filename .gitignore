@@ -1,4 +1,6 @@
 target/
 test-output/
 .idea/
-*.class
+*.iml
+.vscode/
+.env
